@@ -28,7 +28,7 @@ export const NavBar = ({ setIsDark, isDark }) => {
               <a href='#connect' className='hover:text-[var(--accent-purple)] transition-colors duration-150 relative py-1 after:content-[""] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-[var(--accent-purple)] hover:after:w-full after:transition-all after:duration-200'>
                 Connect
               </a>
-              <a href='https://drive.google.com/file/d/1y-7-ON-6GG6HNefpto1nWVHopeidzhmO/view?usp=sharing' target="_blank" rel="noopener noreferrer" className='hover:text-[var(--accent-purple)] transition-colors duration-150 relative py-1 after:content-[""] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-[var(--accent-purple)] hover:after:w-full after:transition-all after:duration-200'>
+              <a href='https://drive.google.com/file/d/1skIAX2LMiy_rCVHJGUQVLwU9RmUgTXBZ/view?usp=sharing' target="_blank" rel="noopener noreferrer" className='hover:text-[var(--accent-purple)] transition-colors duration-150 relative py-1 after:content-[""] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-[var(--accent-purple)] hover:after:w-full after:transition-all after:duration-200'>
                 Resume
               </a>
             </div>
