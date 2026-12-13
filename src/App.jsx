@@ -227,7 +227,7 @@ function App() {
           <a href="https://github.com/Aditya4kushwaha" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-[#1c1c1c] hover:bg-[#2a2a2a] text-white rounded-md border border-gray-800 transition-colors text-sm font-medium">
             <SiGithub className="w-4 h-4" /> GitHub
           </a>
-          <a href="https://drive.google.com/file/d/1nSf5jlrzxlW3AVJRLZRIzaX2NEf8Q81m/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-[#1c1c1c] hover:bg-[#2a2a2a] text-white rounded-md border border-gray-800 transition-colors text-sm font-medium">
+          <a href="https://drive.google.com/file/d/107NuG1CSUMWO7QW0GcUSGSCBlufTlEiJ/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-[#1c1c1c] hover:bg-[#2a2a2a] text-white rounded-md border border-gray-800 transition-colors text-sm font-medium">
             <IoDocumentText className="w-4 h-4" /> Resume
           </a>
         </div>
